@@ -1,0 +1,191 @@
+{
+  "schema_version": "2.0",
+  "categories": [
+    {
+      "id": "restaurant",
+      "label": "餐廳",
+      "sub_categories": [
+        {
+          "id": "chinese",
+          "label": "中式"
+        },
+        {
+          "id": "western",
+          "label": "西式"
+        },
+        {
+          "id": "italian_french",
+          "label": "義法"
+        },
+        {
+          "id": "japanese",
+          "label": "日式"
+        },
+        {
+          "id": "hot_pot",
+          "label": "火鍋"
+        },
+        {
+          "id": "bbq",
+          "label": "燒肉"
+        },
+        {
+          "id": "izakaya",
+          "label": "居酒屋"
+        },
+        {
+          "id": "bistro",
+          "label": "餐酒館"
+        },
+        {
+          "id": "bar",
+          "label": "酒吧"
+        },
+        {
+          "id": "cafe",
+          "label": "咖啡廳"
+        },
+        {
+          "id": "dessert",
+          "label": "甜點"
+        },
+        {
+          "id": "afternoon_tea",
+          "label": "下午茶"
+        },
+        {
+          "id": "brunch",
+          "label": "早午餐"
+        },
+        {
+          "id": "omakase",
+          "label": "無菜單料理"
+        }
+      ]
+    },
+    {
+      "id": "attraction",
+      "label": "景點",
+      "sub_categories": [
+        {
+          "id": "outdoors",
+          "label": "戶外踏青"
+        },
+        {
+          "id": "exhibition",
+          "label": "室內展覽"
+        },
+        {
+          "id": "night_view",
+          "label": "夜景"
+        },
+        {
+          "id": "shopping_walk",
+          "label": "文青逛街"
+        },
+        {
+          "id": "craft_diy",
+          "label": "手作／DIY"
+        },
+        {
+          "id": "cinema",
+          "label": "電影"
+        },
+        {
+          "id": "live_house",
+          "label": "Live House"
+        },
+        {
+          "id": "walking",
+          "label": "散步"
+        },
+        {
+          "id": "riverside",
+          "label": "河濱"
+        },
+        {
+          "id": "hot_spring",
+          "label": "溫泉／泡湯"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "label": "飯店",
+      "sub_categories": [
+        {
+          "id": "romantic",
+          "label": "氣氛浪漫"
+        },
+        {
+          "id": "scenic",
+          "label": "景觀"
+        },
+        {
+          "id": "bathtub",
+          "label": "浴缸"
+        },
+        {
+          "id": "design_hotel",
+          "label": "設計旅店"
+        },
+        {
+          "id": "budget_quality",
+          "label": "平價質感"
+        },
+        {
+          "id": "motel",
+          "label": "汽車旅館"
+        },
+        {
+          "id": "day_use",
+          "label": "休息"
+        },
+        {
+          "id": "private_onsen",
+          "label": "湯屋"
+        }
+      ]
+    }
+  ],
+  "date_vibes": [
+    {
+      "id": "first_date",
+      "label": "曖昧初見"
+    },
+    {
+      "id": "romantic_date",
+      "label": "熱戀放電"
+    },
+    {
+      "id": "anniversary",
+      "label": "紀念日大餐"
+    },
+    {
+      "id": "after_work_drinks",
+      "label": "下班小酌"
+    },
+    {
+      "id": "everyday_date",
+      "label": "老夫老妻日常"
+    }
+  ],
+  "price_bases": [
+    {
+      "id": "per_person",
+      "label": "每人"
+    },
+    {
+      "id": "per_room_night",
+      "label": "每房每晚"
+    },
+    {
+      "id": "per_room_session",
+      "label": "每房每次"
+    },
+    {
+      "id": "per_group_session",
+      "label": "每組每次"
+    }
+  ]
+}

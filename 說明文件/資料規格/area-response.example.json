@@ -1,0 +1,204 @@
+{
+  "schema_version": "2.0",
+  "demo": true,
+  "area": {
+    "area_id": "taipei_daan",
+    "city_id": "taipei",
+    "city_name": "臺北市",
+    "area_name": "大安區",
+    "center": [
+      25.0267,
+      121.5435
+    ],
+    "default_zoom": 14,
+    "enabled": true
+  },
+  "data": {
+    "revision": null,
+    "freshness": "missing",
+    "last_published_at": null,
+    "expires_at": null,
+    "places": [
+      {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "area_id": "taipei_daan",
+        "name": "格式示例餐廳（未查證，勿發布）",
+        "category": "restaurant",
+        "sub_categories": [
+          "bistro",
+          "western"
+        ],
+        "date_vibes": [],
+        "price_options": [
+          {
+            "currency": "TWD",
+            "basis": "per_person",
+            "amount_min": 600,
+            "amount_max": 900,
+            "duration_minutes": null,
+            "note": "示例價格，非實際報價"
+          }
+        ],
+        "lat": null,
+        "lng": null,
+        "address": null,
+        "opening_hours": null,
+        "check_in_time": null,
+        "check_out_time": null,
+        "time_slots": [],
+        "is_indoor": null,
+        "reservation": "unknown",
+        "minimum_charge": null,
+        "service_charge": null,
+        "highlight": null,
+        "photo": null,
+        "official_url": null,
+        "business_status": "unknown",
+        "verification_status": "pending_review",
+        "selection_status": "source_only",
+        "last_verified_at": null,
+        "sources": [
+          {
+            "provider": "demo_only",
+            "record_id": null,
+            "url": "https://example.com/datemap-demo",
+            "fields": [
+              "name",
+              "price_options"
+            ],
+            "retrieved_at": "2026-12-14T08:00:00Z",
+            "source_updated_at": null,
+            "checked_at": null,
+            "reuse_basis": "格式示意，未查證且不允許發布",
+            "storage_allowed": false
+          }
+        ]
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "area_id": "taipei_daan",
+        "name": "格式示例免費景點（未查證，勿發布）",
+        "category": "attraction",
+        "sub_categories": [
+          "walking",
+          "riverside"
+        ],
+        "date_vibes": [],
+        "price_options": [
+          {
+            "currency": "TWD",
+            "basis": "per_person",
+            "amount_min": 0,
+            "amount_max": 0,
+            "duration_minutes": null,
+            "note": "示例：若已確認免費則以 0～0 表示"
+          }
+        ],
+        "lat": null,
+        "lng": null,
+        "address": null,
+        "opening_hours": null,
+        "check_in_time": null,
+        "check_out_time": null,
+        "time_slots": [],
+        "is_indoor": null,
+        "reservation": "unknown",
+        "minimum_charge": null,
+        "service_charge": null,
+        "highlight": null,
+        "photo": null,
+        "official_url": null,
+        "business_status": "unknown",
+        "verification_status": "pending_review",
+        "selection_status": "source_only",
+        "last_verified_at": null,
+        "sources": [
+          {
+            "provider": "demo_only",
+            "record_id": null,
+            "url": "https://example.com/datemap-demo",
+            "fields": [
+              "name",
+              "price_options"
+            ],
+            "retrieved_at": "2026-12-14T08:00:00Z",
+            "source_updated_at": null,
+            "checked_at": null,
+            "reuse_basis": "格式示意，未查證且不允許發布",
+            "storage_allowed": false
+          }
+        ]
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000003",
+        "area_id": "taipei_daan",
+        "name": "格式示例飯店（未查證，勿發布）",
+        "category": "hotel",
+        "sub_categories": [
+          "design_hotel",
+          "bathtub"
+        ],
+        "date_vibes": [],
+        "price_options": [
+          {
+            "currency": "TWD",
+            "basis": "per_room_night",
+            "amount_min": 3500,
+            "amount_max": 5500,
+            "duration_minutes": null,
+            "note": "示例住宿方案，非實際報價"
+          },
+          {
+            "currency": "TWD",
+            "basis": "per_room_session",
+            "amount_min": 1200,
+            "amount_max": 1800,
+            "duration_minutes": 120,
+            "note": "示例兩小時休息方案，非實際報價"
+          }
+        ],
+        "lat": null,
+        "lng": null,
+        "address": null,
+        "opening_hours": null,
+        "check_in_time": "15:00（示例）",
+        "check_out_time": "11:00（示例）",
+        "time_slots": [],
+        "is_indoor": null,
+        "reservation": "unknown",
+        "minimum_charge": null,
+        "service_charge": null,
+        "highlight": null,
+        "photo": null,
+        "official_url": null,
+        "business_status": "unknown",
+        "verification_status": "pending_review",
+        "selection_status": "source_only",
+        "last_verified_at": null,
+        "sources": [
+          {
+            "provider": "demo_only",
+            "record_id": null,
+            "url": "https://example.com/datemap-demo",
+            "fields": [
+              "name",
+              "price_options"
+            ],
+            "retrieved_at": "2026-12-14T08:00:00Z",
+            "source_updated_at": null,
+            "checked_at": null,
+            "reuse_basis": "格式示意，未查證且不允許發布",
+            "storage_allowed": false
+          }
+        ]
+      }
+    ]
+  },
+  "refresh": {
+    "state": "awaiting_review",
+    "job_id": "10000000-0000-4000-8000-000000000001",
+    "reason_code": "review_required",
+    "next_retry_at": null,
+    "message": "僅作資料格式展示；正式讀取 API 不回傳未發布候選"
+  }
+}

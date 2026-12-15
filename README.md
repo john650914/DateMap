@@ -1,5 +1,36 @@
-# Vue 3 + Vite
+# DateMap 約會地圖
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+以 Vue 3 + Vite (JavaScript) 開發的台灣約會據點地圖專案。
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+目前程式仍為初始範本，需求與資料格式已整理；尚未完成地圖產品介面、真實資料串接或雲端後端。2026-12-15 預計開始第一階段前端原型。
+
+## 開工入口
+
+先讀 [分階段開發與開工清單](說明文件/06-分階段開發與開工清單.md)。
+
+1. 前端原型：示例資料完成介面、地圖、篩選與收藏，不需雲端帳號。
+2. 真實資料驗證：少量核可資料以本地 JSON 接入，確認資料品質與使用體驗。
+3. 雲端後端與上線：Workers + D1 + Queues，完成共用保存、按需更新與限額。
+
+第一版不使用 AI，不需要 Supabase 或 Gemini；Google 評分外連查看，保留本地收藏、移除附近推薦、不設例行資料抓取。
+
+## 說明文件
+
+- [01 功能與介面規格](說明文件/01-網頁需求說明.md)
+- [02 資料契約與預計目錄](說明文件/02-檔案結構.md)
+- [03 資料取得與查證](說明文件/03-資料抓取指南.md)
+- [04 原方案可行性評估（歷史紀錄）](說明文件/04-開發可行性與規畫評估.md)
+- [05 正式後端與服務申請](說明文件/05-按需更新架構與申請指南.md)
+- [06 分階段開發與開工清單](說明文件/06-分階段開發與開工清單.md)
+
+現行規格以根目錄「說明文件」為準，x/ 內的舊文件不作開工依據。page-layout 與 api 技能只作個人專案的技術參考，不套用公司專用程式或業務規範。
+
+## 本地開發
+
+依賴未安裝時先執行 npm ci，再執行：
+
+```sh
+npm run dev
+```
+
+生產建置使用 npm run build；本地查看建置結果使用 npm run preview。第一階段不需配置任何雲端秘密值。
